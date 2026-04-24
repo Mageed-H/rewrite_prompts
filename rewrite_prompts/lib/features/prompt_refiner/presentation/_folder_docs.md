@@ -9,7 +9,7 @@ UI, navigation shell, and Riverpod wiring. Observes async refinement state and s
 | Path | Role |
 |------|------|
 | `screens/main_shell_screen.dart` | Desktop **sidebar** (`NavigationRail`) + main workspace (input, Refine, preview card). |
-| `providers/prompt_refiner_providers.dart` | `dio` + `ApiClient` + use case + `PromptRefinerNotifier` (`AsyncNotifier`). |
+| `providers/prompt_refiner_providers.dart` | `dio` + `ApiClient` + use case + `PromptRefinerNotifier` (`AutoDisposeAsyncNotifier`). |
 | `widgets/prompt_input_field.dart` | RTL multiline input styled by theme. |
 | `widgets/refine_action_button.dart` | Primary **Refine** control with `flutter_animate` when idle. |
 | `widgets/refined_prompt_dialog.dart` | Modal preview + **Copy to clipboard**. |
